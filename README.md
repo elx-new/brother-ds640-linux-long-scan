@@ -3,6 +3,9 @@
 Native Linux USB utility and persistent GTK3 desktop app for scanning **long receipts (up to 1,828.8 mm / 72 inches)** in a single pass on the **Brother DS-640**, bypassing the 355.6 mm brscan5 SANE limit.
 
 > Unofficial community project, not affiliated with Brother Industries, Ltd.
+>
+> <img width="436" height="301" alt="image" src="https://github.com/user-attachments/assets/97baf8d0-9c3f-4bc8-945e-82fb7187f71a" />
+
 
 ## Requirements (Ubuntu / Debian / Linux Mint)
 
