@@ -3,8 +3,8 @@
 Native Linux USB utility and persistent GTK3 desktop app for scanning **long receipts (up to 1,828.8 mm / 72 inches)** in a single pass on the **Brother DS-640**, bypassing the 355.6 mm brscan5 SANE limit.
 
 > Unofficial community project, not affiliated with Brother Industries, Ltd.
->
-> <img width="436" height="301" alt="image" src="https://github.com/user-attachments/assets/97baf8d0-9c3f-4bc8-945e-82fb7187f71a" />
+
+<img width="436" height="301" alt="image" src="https://github.com/user-attachments/assets/97baf8d0-9c3f-4bc8-945e-82fb7187f71a" />
 
 
 ## Requirements (Ubuntu / Debian / Linux Mint)
@@ -15,13 +15,15 @@ sudo apt install -y python3-usb python3-pil python3-gi gir1.2-gtk-3.0 sane-utils
 
 ## Installation
 
-1. Run ./install.sh
+1. Make the installer executable and run it:
+   ```bash
+   chmod +x install.sh && ./install.sh
+   ```
 2. Install the udev rule for non-root USB access, then replug the scanner:
-
-```bash
-sudo cp udev/99-brother-ds640.rules /etc/udev/rules.d/
-sudo udevadm control --reload-rules && sudo udevadm trigger
-```
+   ```bash
+   sudo cp udev/99-brother-ds640.rules /etc/udev/rules.d/
+   sudo udevadm control --reload-rules && sudo udevadm trigger
+   ```
 
 ## Protocol Notes (04f9:0468)
 
